@@ -13,6 +13,8 @@ int main(void)
     {
         scanf(",%d", &data[i]);
     }
+    max = data[0];
+    min = data[0];
     for (i = 0; i < NUM; i++)
     {
         if (data[i] > max)
